@@ -17,5 +17,5 @@ fun main(){
     val valor2 = 400
     val res = valor1 + valor2
 
-    println("El Resultado es $res")
+    println("la suma de $valor1 + $valor2 = $res")
 }
